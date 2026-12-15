@@ -82,7 +82,7 @@
         } else {
           st[g] = (st[g] === v) ? '' : v;
           Array.prototype.forEach.call(mk.querySelectorAll('[data-g="' + g + '"]'), function (x) {
-            x.classList.toggle('on', st[g] === v);
+            x.classList.toggle('on', x.getAttribute('data-v') === st[g]);
           });
         }
         render();
